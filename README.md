@@ -40,7 +40,7 @@ Special care was given to ensuring the floating reservation bar and room invento
 ## Tech Stack
 
 | Layer | Technologies | Details |
-| :--- | :--- | :--- |
+|---|---|---|
 | **Structure** | Semantic HTML5 | Clean section hierarchy, video tags, accessible image attributes |
 | **Styling** | Modern CSS3 & Bootstrap 5 | Gold accent branding, responsive grid, flexbox, micro-transitions, media queries |
 | **Icons & Fonts** | Google Fonts & Remix Icon | Elegant typography with Remix Icon vector graphics |
@@ -69,18 +69,22 @@ hotel-zante-clone/
 No build tools or bundlers are required.
 
 ### 1. Clone the repository
+
 ```bash
 git clone https://github.com/syedabsar99/hotel-zante-clone.git
 ```
 
 ### 2. Open locally
+
 Launch `index.html` in your browser:
+
 ```bash
 cd hotel-zante-clone
 start index.html
 ```
 
 Or run via any static web server:
+
 ```bash
 npx serve .
 # or
@@ -96,8 +100,8 @@ python -m http.server 8080
 - **Education**: Bachelor of Computer Applications (BCA), Chandigarh University (8.35 SGPA)
 - **Portfolio**: [syedabsar99.github.io/portfolio](https://syedabsar99.github.io/portfolio/)
 - **GitHub**: [@syedabsar99](https://github.com/syedabsar99)
-- **LinkedIn**: [linkedin.com/in/syed-noor-ul-absar-7b6408365](https://www.linkedin.com/in/syed-noor-ul-absar-7b6408365/)
-- **Email**: syedabsar99@gmail.com
+- **LinkedIn**: [linkedin.com/in/syednoorulabsar](https://www.linkedin.com/in/syednoorulabsar/)
+- **Email**: [syedabsar99@gmail.com](mailto:syedabsar99@gmail.com)
 
 ---
 
